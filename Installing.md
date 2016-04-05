@@ -2,6 +2,7 @@ Installing the iDigBio Media Appliance
 ===============================
 
 **Which install procedure should I follow?**
+
 The packaged versions of the iDigBio Media Appliance will also install the [Anaconda](https://anaconda.org/) Python environment. If you are wondering why that last sentence is talking about snakes, its probably safe to go ahead and run the simple install. If you use any other Python programs or applications, and are familiar with installing python packages, you should run the advanced install. If you are somewhere in between and need help determining how best to install the appliance in your environment, please contact iDigBio's Technical team at [idigbio@acis.ufl.edu](mailto:idigbio@acis.ufl.edu).
 
 Simple Install
