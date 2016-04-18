@@ -12,7 +12,7 @@ Open https://github.com/idigbio/idigbio-media-appliance/releases/latest in anoth
 
 **Windows Users**
 
-Under the Downloads heading, choose the file that matches your operating system. Windows users, only download the 64 bit package (Windows-x86-64) if you are sure that you are running 64 bit Windows. The 32 bit package (Windows-x86) should work on both 32 and 64 bit versions of Windows.
+Under the Downloads heading, choose the file that matches your operating system. Only download the 64 bit package (Windows-x86-64) if you are sure that you are running 64 bit Windows. The 32 bit package (Windows-x86) should work on both 32 and 64 bit versions of Windows.
 
 Run the installer file that downloads and proceed through the installation steps. For the vast majority of users, the default options are correct.
 
@@ -27,6 +27,30 @@ This should open a command prompt, and then shortly afterwards your default brow
 To close the appliance once you are done using it (and all uploads have finished). Close the browser tab with the appliance in it, then click the X box in the upper right hand corner of the appliance command prompt window.
 
 **Mac OS X Users (Intel Mac only)**
+
+On Mac OS X, installation of the media appliance require some minor use of the terminal.
+
+Under the Downloads heading, choose the file that matches your operating system (MacOSX). Once it is done downloading, open the Terminal window (either by navigating to the Applications Folder or by typing Terminal into spotlight).
+
+At the terminal prompt type the following to change into the directory you downloaded the file to (the default should be Downloads). If you downloaded the file to another location (eg. Desktop), you will need to change directory to that location instead.
+
+> cd Downloads
+
+To find out what version you downloaded type (or copy and paste):
+
+> ls iDigBioMediaAppliance-*MacOSX-x86_64.sh
+
+That should return a list of file names, with the asterisk in the previous command replaced with a number. Pick the file name with the largest number, and use that name for the following commands. 
+
+Then, to enable the installer to run, type (using the file name from the above command):
+
+> chmod +x iDigBioMediaAppliance-<version number>-MacOSX-x86_64.sh
+
+Then, to run the installer type (again, using the file name above) :
+
+> ./iDigBioMediaAppliance-<version number>-MacOSX-x86_64.sh
+
+This will print out a serious of questions in the terminal. You should read over them just to make sure, but in most cases the default answers will be fine and you can accept them by pressing the ENTER key.
 
 **Linux Users**
 
