@@ -28,7 +28,7 @@ To close the appliance once you are done using it (and all uploads have finished
 
 **Mac OS X Users (Intel Mac only)**
 
-On Mac OS X, installation of the media appliance require some minor use of the terminal.
+On Mac OS X, installation of the media appliance require some minor use of the terminal. You should not require administrative privileges to install the appliance with the default options.
 
 Under the Downloads heading, choose the file that matches your operating system (MacOSX). Once it is done downloading, open the Terminal window (either by navigating to the Applications Folder or by typing Terminal into spotlight).
 
@@ -52,9 +52,21 @@ Then, to run the installer type (again, using the file name above) :
 
 This will print out a serious of questions in the terminal. You should read over them just to make sure, but in most cases the default answers will be fine and you can accept them by pressing the ENTER key.
 
+Once this is done, you can close the terminal window with the installer.
+
+After installation, you can run the appliance by typing the following into spotlight search:
+
+idigbio_media_appliance
+
+Or opening up a terminal window and typing:
+
+> idigbio_media_appliance
+
+Either of these methods should open your default browser to the appliance home page. To close the appliance, just close the terminal window in which the appliance in running.
+
 **Linux Users**
 
-On Mac OS X, installation of the media appliance require some minor use of the terminal.
+On Linux, installation of the media appliance require some minor use of the terminal. You should not require administrative privileges to install the appliance with the default options.
 
 Under the Downloads heading, choose the file that matches your operating system (Linux). Once it is done downloading, open a terminal window.
 
@@ -77,6 +89,12 @@ Then, to run the installer type (again, using the file name above) :
 > ./iDigBioMediaAppliance-&lt;version number&gt;-Linux-x86_64.sh
 
 This will print out a serious of questions in the terminal. You should read over them just to make sure, but in most cases the default answers will be fine and you can accept them by pressing the ENTER key.
+
+After installation, you can run the appliance by opening up a terminal window and typing:
+
+> idigbio_media_appliance
+
+Either of these methods should open your default browser to the appliance home page. To close the appliance, just close the terminal window in which the appliance in running.
 
 Advanced Install
 -----------------------
