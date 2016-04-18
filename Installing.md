@@ -99,7 +99,7 @@ Either of these methods should open your default browser to the appliance home p
 Advanced Install
 -----------------------
 
-The iDigBio Media appliance is distributed as a python package. If you already have a version of python 2.7 or 3.5 installed on your machine, you can install the iDigBio Media Appliance with pip:
+The iDigBio Media appliance is distributed as a python package. If you already have a version of python 2.7 or 3.5 installed on your machine, you can install the iDigBio Media Appliance with pip (skip the sudo if you're installing to a virtual environment):
 
 > $ sudo pip install idigbio-media-appliance
 
@@ -112,3 +112,5 @@ Once it is installed you will be able to run the appliance with an executable sc
 > $ idigbio_media_appliance
 
 This should open your default browser window, pointed at http://localhost:5000/ , where the appliance web server is running.
+
+To exit the appliance, just CTRL-C the process in the terminal.
