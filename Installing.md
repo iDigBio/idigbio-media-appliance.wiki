@@ -40,7 +40,7 @@ To find out what version you downloaded type (or copy and paste):
 
 > ls iDigBioMediaAppliance-*MacOSX-x86_64.sh
 
-That should return a list of file names, with the asterisk in the previous command replaced with a number. Pick the file name with the largest number, and use that name for the following commands. 
+That should return a list of file names with the asterisk in the previous command replaced with a number, eg. that should look like iDigBioMediaAppliance-2.0.6-MacOSX-x86_64.sh . Pick the file name with the largest number, and use that name for the following commands. 
 
 Then, to enable the installer to run, type (using the file name from the above command):
 
