@@ -44,11 +44,11 @@ That should return a list of file names, with the asterisk in the previous comma
 
 Then, to enable the installer to run, type (using the file name from the above command):
 
-> chmod +x iDigBioMediaAppliance-<version number>-MacOSX-x86_64.sh
+> chmod +x iDigBioMediaAppliance-&lt;version number&gt;-MacOSX-x86_64.sh
 
 Then, to run the installer type (again, using the file name above) :
 
-> ./iDigBioMediaAppliance-<version number>-MacOSX-x86_64.sh
+> ./iDigBioMediaAppliance-&lt;version number&gt;-MacOSX-x86_64.sh
 
 This will print out a serious of questions in the terminal. You should read over them just to make sure, but in most cases the default answers will be fine and you can accept them by pressing the ENTER key.
 
