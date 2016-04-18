@@ -54,6 +54,30 @@ This will print out a serious of questions in the terminal. You should read over
 
 **Linux Users**
 
+On Mac OS X, installation of the media appliance require some minor use of the terminal.
+
+Under the Downloads heading, choose the file that matches your operating system (Linux). Once it is done downloading, open a terminal window.
+
+At the terminal prompt type the following to change into the directory you downloaded the file to (the default should be Downloads). If you downloaded the file to another location (eg. Desktop), you will need to change directory to that location instead.
+
+> cd Downloads
+
+To find out what version you downloaded type (or copy and paste):
+
+> ls iDigBioMediaAppliance-*Linux-x86_64.sh
+
+That should return a list of file names with the asterisk in the previous command replaced with a number, eg. that should look like iDigBioMediaAppliance-2.0.6-Linux-x86_64.sh . Pick the file name with the largest number, and use that name for the following commands. 
+
+Then, to enable the installer to run, type (using the file name from the above command):
+
+> chmod +x iDigBioMediaAppliance-&lt;version number&gt;-Linux-x86_64.sh
+
+Then, to run the installer type (again, using the file name above) :
+
+> ./iDigBioMediaAppliance-&lt;version number&gt;-Linux-x86_64.sh
+
+This will print out a serious of questions in the terminal. You should read over them just to make sure, but in most cases the default answers will be fine and you can accept them by pressing the ENTER key.
+
 Advanced Install
 -----------------------
 
