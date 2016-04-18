@@ -30,6 +30,8 @@ To close the appliance once you are done using it (and all uploads have finished
 
 On Mac OS X, installation of the media appliance require some minor use of the terminal. You should not require administrative privileges to install the appliance with the default options.
 
+[Watch a screencast of the installation process here.](https://showterm.io/f40edc028263f15ef1235#fast)
+
 Under the Downloads heading, choose the file that matches your operating system (MacOSX). Once it is done downloading, open the Terminal window (either by navigating to the Applications Folder or by typing Terminal into spotlight).
 
 At the terminal prompt type the following to change into the directory you downloaded the file to (the default should be Downloads). If you downloaded the file to another location (eg. Desktop), you will need to change directory to that location instead.
