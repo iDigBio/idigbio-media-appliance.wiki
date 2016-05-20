@@ -1,3 +1,6 @@
+Setup
+=====
+
 Install anaconda
 
 source ~/anaconda3/bin/activate root
@@ -11,6 +14,9 @@ conda install constructor
     EOF
 
 pip install -r dev-reqs.txt
+
+Build
+=====
 
 ./cut-release
 
