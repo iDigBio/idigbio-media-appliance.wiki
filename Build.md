@@ -1,6 +1,7 @@
 Install anaconda
 
 source ~/anaconda3/bin/activate root
+
 conda install constructor
 
     cat > ~/.condarc <<EOF
@@ -12,4 +13,5 @@ conda install constructor
 pip install -r dev-reqs.txt
 
 ./cut-release
+
 constructor .
