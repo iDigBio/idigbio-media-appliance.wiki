@@ -14,6 +14,7 @@ conda install constructor
     EOF
 
 pip install -r dev-reqs.txt
+mkdir -p ~/conda-buidsl/platform-pack/
 
 Build
 =====
