@@ -22,7 +22,7 @@ For example, opent the Start Menu and type into the "Run..." or "Search programs
 
 > idigbio_media_appliance
 
-or, if Windows folder options are configured not to "Hide extensions for known file types" the program appear as:
+or, if Windows folder options are configured not to "Hide extensions for known file types" the program name will appear as:
 
 > idigbio_media_appliance.bat
 
@@ -30,7 +30,9 @@ If you installed the appliance for just the current user (this is the default in
 
 If you want to create a shortcut on the desktop you would enter "idigbio_media_appliance" or "idigbio_media_appliance.bat" into the "command to run" box.
 
-Running the batch file should open a command prompt, start some programs in the background, and then direct your  default browser to a web page pointed at the iDigBio Media Appliance local web app.
+Running the batch file should open a command prompt, start some programs in the background, possibly download some updated helper programs, and then direct your default browser to a web page pointed at the iDigBio Media Appliance local web app running at http://localhost:5000/
+
+It may take a while before the web page is visible for the first time.
 
 To close the appliance once you are done using it (and all uploads have finished), close the browser tab with the appliance in it, then click the X box in the upper right hand corner of the appliance command prompt window.
 
