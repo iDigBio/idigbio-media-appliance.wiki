@@ -14,17 +14,25 @@ Open https://github.com/idigbio/idigbio-media-appliance/releases/latest in anoth
 
 Under the Downloads heading, choose the file that matches your operating system. Only download the 64 bit package (Windows-x86-64) if you are sure that you are running 64 bit Windows. The 32 bit package (Windows-x86) should work on both 32 and 64 bit versions of Windows.
 
-Run the installer file that downloads and proceed through the installation steps. For the vast majority of users, the default options are correct.
+The Windows packages are executable (.exe) installer programs. Download the .exe to your computer and run the program to proceed through the installation steps. For the vast majority of users, the default options are correct.
 
-To launch the iDigBio Media Appliance once the install is finished, go to the start menu and type:
+After the installation is finished you are ready to launch the iDigBio Media Appliance via the included batch file (.bat).  In most Windows installations, you can do this by running "idigbio_media_appliance".
+
+For example, opent the Start Menu and type into the "Run..." or "Search programs and files" box:
 
 > idigbio_media_appliance
 
-You can also create a shortcut to the program by creating a new shortcut and entering that command in the "command to run" box.
+or, if Windows folder options are configured not to "Hide extensions for known file types" the program appear as:
 
-This should open a command prompt, and then shortly afterwards your default browser should open a web page pointed at the iDigBio Media Appliance.
+> idigbio_media_appliance.bat
 
-To close the appliance once you are done using it (and all uploads have finished). Close the browser tab with the appliance in it, then click the X box in the upper right hand corner of the appliance command prompt window.
+If you installed the appliance for just the current user (this is the default in the Installer), the idigbio_media_appliance.bat file is located in the "iDigBioMediaAppliance" folder inside the user profile, typically "C:\Users\<username>\iDigBioMediaAppliance\Scripts\idigbio_media_appliance.bat"
+
+If you want to create a shortcut on the desktop you would enter "idigbio_media_appliance" or "idigbio_media_appliance.bat" into the "command to run" box.
+
+Running the batch file should open a command prompt, start some programs in the background, and then direct your  default browser to a web page pointed at the iDigBio Media Appliance local web app.
+
+To close the appliance once you are done using it (and all uploads have finished), close the browser tab with the appliance in it, then click the X box in the upper right hand corner of the appliance command prompt window.
 
 **Mac OS X Users (Intel Mac only)**
 
