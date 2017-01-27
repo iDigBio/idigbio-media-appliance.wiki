@@ -62,6 +62,10 @@ It may take a while before the web page is visible for the first time.
 
 ![](screenshot_appliance_first_run_uuid_api_key.png)
 
+When first running the appliance you will need to enter the 
+
+If you do not have an API key yet, please contact iDigBio's Technical team at  [mailto:idigbio@acis.ufl.edu] and note the collection / organization that is requesting the key.
+
 To close the appliance once you are done using it (and all uploads have finished), close the browser tab with the appliance in it, then click the X box in the upper right hand corner of the appliance command prompt window.
 
 **Mac OS X Users (Intel Mac only)**
