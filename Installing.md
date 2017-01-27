@@ -54,7 +54,7 @@ If you installed the appliance for just the current user (this is the default in
 
 If you want to create a shortcut on the desktop you would enter "idigbio_media_appliance" or "idigbio_media_appliance.bat" into the "command to run" box.
 
-Running the batch file should open a command prompt, start some programs in the background, possibly download some updated helper programs, and then direct your default browser to a web page pointed at the iDigBio Media Appliance local web app running at http://localhost:5000/
+Running the batch file should open a command prompt, start some programs in the background, possibly download some updated helper programs, and then direct your default browser to a web page pointed at the iDigBio Media Appliance local web app running on your own computer at http://localhost:5000/
 
 ![](screenshot_bat_running.png)
 
