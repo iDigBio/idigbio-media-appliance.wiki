@@ -1,11 +1,10 @@
-Installing the iDigBio Media Appliance
-===============================
+# Installing the iDigBio Media Appliance
 
-**Which install procedure should I follow?**
+## Which install procedure should I follow?
 
 There are two ways to install the appliance: simple, and advanced. We expect that most Windows/Mac OSX desktop users will follow the simple install procedure. The packaged versions of the iDigBio Media Appliance will also install the [Anaconda](https://anaconda.org/) Python environment. If you are wondering why that last sentence is talking about snakes, it's probably the case that you do not run Python programs and probably safe to go ahead and run the simple install. If you use any other Python programs or applications, and are familiar with installing python packages, you should run the advanced install. If you are somewhere in between, or unsure and need help determining how best to install the appliance in your environment, please contact the [iDigBio Technical Team (idigbio@acis.ufl.edu)](mailto:idigbio@acis.ufl.edu?subject=iDigBio Media Appliance - help request).
 
-**First Time Configuration**
+## First Time Configuration
 
 After completing one of the sets of install instructions below, a functioning iDigBio Media Appliance screen should appear in your system's default browser at http://localhost:5000/
 
@@ -17,15 +16,16 @@ If you do not yet have an API key, please email your request to the [iDigBio Tec
 
 The "Account Alias" is a friendly name you set yourself to go with this UUID and API Key pair.
 
-
-Simple Install
--------------------
+## Download
 
 Open https://github.com/idigbio/idigbio-media-appliance/releases/latest in another tab or window in your browser so you can keep these instructions open.
 
 ![](screenshot_github_releases.png)
 
-**Windows Users**
+
+## Simple Install
+
+### Windows Users
 
 Under the Downloads heading, choose the file that matches your operating system. Only download the 64 bit package (Windows-x86-64) if you are sure that you are running 64 bit Windows. The 32 bit package (Windows-x86) should work on both 32 and 64 bit versions of Windows.
 
@@ -75,7 +75,7 @@ It may take a while before the web page is visible for the first time.
 
 To close the appliance once you are done using it (and all uploads have finished), close the browser tab with the appliance in it, then click the X box in the upper right hand corner of the appliance command prompt window.
 
-**Mac OS X Users (Intel Mac only)**
+### Mac OS X Users (Intel Mac only)
 
 On Mac OS X, installation of the media appliance require some minor use of the terminal. You should not require administrative privileges to install the appliance with the default options.
 
@@ -115,7 +115,7 @@ Or opening up a terminal window and typing:
 
 Either of these methods should open your default browser to the appliance home page. To close the appliance, just close the terminal window in which the appliance in running.
 
-**Linux Users**
+### Linux Users
 
 On Linux, installation of the media appliance require some minor use of the terminal. You should not require administrative privileges to install the appliance with the default options.
 
@@ -147,8 +147,7 @@ After installation, you can run the appliance by opening up a terminal window an
 
 Either of these methods should open your default browser to the appliance home page. To close the appliance, just close the terminal window in which the appliance in running.
 
-Advanced Install
------------------------
+## Advanced Install
 
 The iDigBio Media appliance is distributed as a python package. If you already have a version of python 2.7 or 3.5 installed on your machine, you can install the iDigBio Media Appliance with pip (skip the sudo if you're installing to a virtual environment):
 
