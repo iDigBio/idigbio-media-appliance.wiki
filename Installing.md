@@ -56,7 +56,7 @@ If you want to create a shortcut on the desktop you would enter "idigbio_media_a
 
 Running the batch file should open a command prompt, start some programs in the background, possibly download some updated helper programs, and then direct your default browser to a web page pointed at the iDigBio Media Appliance local web app running at http://localhost:5000/
 
-![](screenshot_screenshot_bat_running.png)
+![](screenshot_bat_running.png)
 
 It may take a while before the web page is visible for the first time.
 
