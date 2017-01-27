@@ -3,7 +3,7 @@ Installing the iDigBio Media Appliance
 
 **Which install procedure should I follow?**
 
-There are two ways to install the appliance: simple, and advanced. We expect that most Windows/Mac OSX desktop users will follow the simple install procedure. The packaged versions of the iDigBio Media Appliance will also install the [Anaconda](https://anaconda.org/) Python environment. If you are wondering why that last sentence is talking about snakes, it's probably the case that you do not run Python programs and probably safe to go ahead and run the simple install. If you use any other Python programs or applications, and are familiar with installing python packages, you should run the advanced install. If you are somewhere in between, or unsure and need help determining how best to install the appliance in your environment, please contact iDigBio's Technical team at [idigbio@acis.ufl.edu](mailto:idigbio@acis.ufl.edu).
+There are two ways to install the appliance: simple, and advanced. We expect that most Windows/Mac OSX desktop users will follow the simple install procedure. The packaged versions of the iDigBio Media Appliance will also install the [Anaconda](https://anaconda.org/) Python environment. If you are wondering why that last sentence is talking about snakes, it's probably the case that you do not run Python programs and probably safe to go ahead and run the simple install. If you use any other Python programs or applications, and are familiar with installing python packages, you should run the advanced install. If you are somewhere in between, or unsure and need help determining how best to install the appliance in your environment, please contact the [iDigBio Technical Team](mailto:idigbio@acis.ufl.edu?subject=help with iDigBio Media Appliance).
 
 Simple Install
 -------------------
@@ -64,7 +64,7 @@ It may take a while before the web page is visible for the first time.
 
 When first running the appliance you will need to enter the 
 
-If you do not have an API key yet, please contact iDigBio's Technical team at  [idigbio@acis.ufl.edu](mailto:idigbio@acis.ufl.edu?subject=Request for API Key - iDigBio Media Appliance) and note the collection / organization that is requesting the key.
+If you do not yet have an API key, please email your request to the [iDigBio Technical Team]  (mailto:idigbio@acis.ufl.edu?subject=Request for API Key - iDigBio Media Appliance) with a short description of the intended use, the collection(s) and organization(s) involved, etc.
 
 To close the appliance once you are done using it (and all uploads have finished), close the browser tab with the appliance in it, then click the X box in the upper right hand corner of the appliance command prompt window.
 
