@@ -18,9 +18,29 @@ Under the Downloads heading, choose the file that matches your operating system.
 
 The Windows packages are executable (.exe) installer programs. Download the .exe to your computer and run the program to proceed through the installation steps. For the vast majority of users, the default options are correct.
 
+The following screenshots walk through the Windows installer screens.
+
+![](screenshot_installer_welcome.png)
+
+![](screenshot_installer_eula.png)
+
+![](screenshot_installer_installation_type.png)
+
+![](screenshot_installer_install_location.png)
+
+![](screenshot_installer_advanced_options.png)
+
+![](screenshot_installer_progress.png)
+
+![](screenshot_installer_progress_completed.png)
+
+![](screenshot_installer_finish.png)
+
 After the installation is finished you are ready to launch the iDigBio Media Appliance via the included batch file (.bat).  In most Windows installations, you can do this by running "idigbio_media_appliance".
 
-For example, opent the Start Menu and type into the "Run..." or "Search programs and files" box:
+![](screenshot_start_bat.png)
+
+For example, open the Start Menu and type into the "Run..." or "Search programs and files" box:
 
 > idigbio_media_appliance
 
@@ -30,11 +50,17 @@ or, if Windows folder options are configured not to "Hide extensions for known f
 
 If you installed the appliance for just the current user (this is the default in the Installer), the idigbio_media_appliance.bat file is located in the "iDigBioMediaAppliance" folder inside the user profile, typically "C:\Users\<username>\iDigBioMediaAppliance\Scripts\idigbio_media_appliance.bat"
 
+![](screenshot_explorer_installed_directory.png)
+
 If you want to create a shortcut on the desktop you would enter "idigbio_media_appliance" or "idigbio_media_appliance.bat" into the "command to run" box.
 
 Running the batch file should open a command prompt, start some programs in the background, possibly download some updated helper programs, and then direct your default browser to a web page pointed at the iDigBio Media Appliance local web app running at http://localhost:5000/
 
+![](screenshot_screenshot_bat_running.png)
+
 It may take a while before the web page is visible for the first time.
+
+![](screenshot_appliance_first_run_uuid_api_key.png)
 
 To close the appliance once you are done using it (and all uploads have finished), close the browser tab with the appliance in it, then click the X box in the upper right hand corner of the appliance command prompt window.
 
