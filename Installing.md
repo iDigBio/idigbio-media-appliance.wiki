@@ -48,7 +48,7 @@ or, if Windows folder options are configured not to "Hide extensions for known f
 
 > idigbio_media_appliance.bat
 
-If you installed the appliance for just the current user (this is the default in the Installer), the idigbio_media_appliance.bat file is located in the "iDigBioMediaAppliance" folder inside the user profile, typically "C:\Users\<username>\iDigBioMediaAppliance\Scripts\idigbio_media_appliance.bat"
+If you installed the appliance for just the current user (this is the default in the Installer), the idigbio_media_appliance.bat file is located in the "Scripts" folder under the "iDigBioMediaAppliance" folder inside the user profile, typically "C:\Users\<username>\iDigBioMediaAppliance\Scripts\idigbio_media_appliance.bat"
 
 ![](screenshot_explorer_installed_directory.png)
 
