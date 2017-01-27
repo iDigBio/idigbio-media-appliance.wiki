@@ -4,3 +4,6 @@ The iDigBio Media Appliance is a cross-platform local web app that is used to up
 
 New users of the iDigBio Media Appliance will likely want to start with the [Install docs](wiki/Installing).
 
+Users are recommended to download the software from "latest releases" on github:
+
+https://github.com/idigbio/idigbio-media-appliance/releases/latest
