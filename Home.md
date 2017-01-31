@@ -7,3 +7,8 @@ New users of the iDigBio Media Appliance will likely want to start with the [Ins
 Users are recommended to download the software from "latest releases" on github:
 
 https://github.com/idigbio/idigbio-media-appliance/releases/latest
+
+
+Supported browsers include recent Firefox and Chrome.  The use of Internet Explorer is strongly discouraged due to a number of known compatibility issues.
+
+Supported operating systems include 64-bit Linux and OS X, and both 32- and 64-bit Windows.
