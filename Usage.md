@@ -8,13 +8,13 @@ When the appliance is running, a functioning iDigBio Media Appliance screen shou
 
 ## Upload
 
-*Upload Via CSV* is used when you have a .csv file already prepared for the appliance.
+**Upload Via CSV** is used when you have a .csv file already prepared for the appliance.
 
 ![](screenshot_appliance_upload_via_csv.png)
 
 ## Generate
 
-*Generate CSV* is used when you need the appliance to scan your filesystem for images and create a .csv file for you.
+**Generate CSV** is used when you need the appliance to scan your filesystem for media and create a .csv for you that contains a list of filenames.
 
 ![](screenshot_appliance_generate_csv.png)
 
