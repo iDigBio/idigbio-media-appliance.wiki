@@ -8,13 +8,14 @@ This document assumes that the iDigBio Media Appliance is installed and running,
 
 ##Upload Via CSV
 
-**Upload** is used when a .csv file has already been prepared with a list of filenames suitable for the appliance to consume.
+The **Upload** button is used when a .csv file has already been prepared with a list of filenames suitable for the appliance to consume.
 
 ![screenshot of appliance upload via csv](screenshot_appliance_upload_via_csv.png)
 
 ## Generate CSV
 
-**Generate CSV** is used to scan the filesystem for media and create a .csv containing a list of filenames suitable for the appliance to consume.
-**Generate CSV & Upload Files** will also proceed with trying to upload the media after creating a .csv.
+The **Generate CSV** button is used to scan the filesystem for media and create a .csv containing a list of filenames suitable for the appliance to consume.
+
+The **Generate CSV & Upload Files** button will additionally proceed with trying to upload the media after creating a .csv.
 
 ![screenshot of appliance generate csv](screenshot_appliance_generate_csv.png)
