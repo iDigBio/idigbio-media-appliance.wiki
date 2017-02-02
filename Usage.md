@@ -19,3 +19,12 @@ The **Generate CSV** button is used to scan the filesystem for media and create 
 The **Generate CSV & Upload Files** button will additionally proceed with trying to upload the media after creating a .csv.
 
 ![screenshot of appliance generate csv](screenshot_appliance_generate_csv.png)
+
+## Upload History
+
+After the appliance has uploaded media, the upload history will include the list of files that were sent to iDigBio.
+
+To generate a .csv with a list of the original filename and the new public Internet URL of the image in iDigBio, click
+**Download Media as CSV**.
+
+![screenshot of appliance upload history](screenshot_appliance_upload_history.png)
