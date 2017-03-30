@@ -1,6 +1,6 @@
 # Using the iDigBio Media Appliance
 
-For setup and installation, see the [Install docs](wiki/Installing).
+For setup and installation, see the [Install docs](Installing).
 
 This document assumes that the iDigBio Media Appliance is installed and running, that you are using a compatible browser, and that you have navigated to http://localhost:5000/ 
 
