@@ -6,7 +6,7 @@ This document assumes that the iDigBio Media Appliance is installed and running,
 
 ![screenshot of appliance first run](screenshot_appliance_first_run_uuid_api_key.png)
 
-##Upload Via CSV
+## Upload Via CSV
 
 The **Upload** button is used when a .csv file has already been prepared with a list of filenames suitable for the appliance to consume.
 
