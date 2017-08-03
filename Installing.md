@@ -10,11 +10,9 @@ After completing one of the sets of install instructions below, a functioning iD
 
 ![](screenshot_appliance_first_run_uuid_api_key.png)
 
-When first running the appliance you will need to enter the UUID and API Key that you were given.
+When first running the appliance you will need to enter an "Account Alias" of your choice, and the UUID and API Key that you were given.  The account alias will appear in the "previous user" dropdown box on subsequent executions of the appliance.
 
 If you do not yet have an API key, please email your request to the [iDigBio Technical Team (idigbio@acis.ufl.edu)](mailto:idigbio@acis.ufl.edu?subject=Request for API Key - iDigBio Media Appliance) with a short description of the intended use, which collection(s) and organization(s) are involved, etc.
-
-The "Account Alias" is a friendly name you set yourself to go with this UUID and API Key pair.
 
 ## Download
 
