@@ -4,6 +4,16 @@
 
 There are two ways to install the appliance: simple, and advanced. We expect that most Windows/Mac OSX desktop users will follow the simple install procedure. The packaged versions of the iDigBio Media Appliance will also install the [Anaconda](https://anaconda.org/) Python environment. If you are wondering why that last sentence is talking about snakes, it's probably the case that you do not run Python programs and probably safe to go ahead and run the simple install. If you use any other Python programs or applications, and are familiar with installing python packages, you should run the advanced install. If you are somewhere in between, or unsure and need help determining how best to install the appliance in your environment, please contact the iDigBio Technical Team (idigbio@acis.ufl.edu) with a subject line "iDigBio Media Appliance - help request".
 
+## System Requirements
+
+Supported browsers include recent Firefox and Chrome. The use of Internet Explorer and Microsoft Edge are strongly discouraged due to a number of known compatibility issues.
+
+Supported operating systems:
+
+ * Linux (64-bit)
+ * Mac OS X (64-bit version 10.4.7+, Tiger or later)
+ * Microsoft Windows (32- and 64-bit Windows 7 or later)
+
 ## First Time Configuration
 
 After completing one of the sets of install instructions below, a functioning iDigBio Media Appliance screen should appear in your system's default browser at http://localhost:5000/
