@@ -81,6 +81,10 @@ Running the batch file should open a command prompt, start some programs in the 
 
 It may take a while before the web page is visible for the first time.
 
+Supported browsers include recent Firefox and Chrome. The use of Internet Explorer (IE) is strongly discouraged due to a number of known compatibility issues.
+
+If your default browser is IE and the appliance opened in an IE browser window, copy and paste the localhost URL into a supported browser. Close the initial IE tab or window.
+
 To close the appliance once you are done using it (and all uploads have finished), close the browser tab with the appliance in it, then click the X box in the upper right hand corner of the appliance command prompt window.
 
 ### Mac OS X Users (Intel Mac only)
