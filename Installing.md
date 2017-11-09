@@ -2,7 +2,7 @@
 
 ## Which install procedure should I follow?
 
-There are two ways to install the appliance: "Complete" and "Package Only". We expect that most Windows/Mac OSX desktop users will follow the Complete install procedure. The packaged versions of the iDigBio Media Appliance will also install the [Anaconda](https://anaconda.org/) Python environment. If you are wondering why that last sentence is talking about snakes, it's probably the case that you do not run Python programs and probably safe to go ahead and run the Complete install. If you use any other Python programs or applications, and are familiar with installing python packages, you should run the Package Only install. If you are somewhere in between, or unsure and need help determining how best to install the appliance in your environment, please contact the iDigBio Technical Team (idigbio@acis.ufl.edu) with a subject line "iDigBio Media Appliance - help request".
+There are two ways to install the appliance: "Complete" and "Package-Only". We expect that most Windows/Mac OSX desktop users will follow the Complete install procedure. The packaged versions of the iDigBio Media Appliance will also install the [Anaconda](https://anaconda.org/) Python environment. If you are wondering why that last sentence is talking about snakes, it's probably the case that you do not run Python programs and probably safe to go ahead and run the Complete install. If you use any other Python programs or applications, and are familiar with installing python packages, you should run the Package-Only install. If you are somewhere in between, or unsure and need help determining how best to install the appliance in your environment, please contact the iDigBio Technical Team (idigbio@acis.ufl.edu) with a subject line "iDigBio Media Appliance - help request".
 
 ## System Requirements
 
@@ -161,7 +161,7 @@ After installation, you can run the appliance by opening up a terminal window an
 
 Either of these methods should open your default browser to the appliance home page. To close the appliance, just close the terminal window in which the appliance in running.
 
-## Package Only
+## Package-Only Install
 
 The iDigBio Media appliance is also distributed as a python package. If you already have a version of python 2.7 or 3.5 installed on your machine, you can install the iDigBio Media Appliance with pip (skip the sudo if you're installing to a virtual environment):
 
